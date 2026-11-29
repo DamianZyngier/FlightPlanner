@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T23:22:45.764115",
+  "last_updated": "2026-11-29T05:44:08.260504",
   "current_best": [
     {
       "id": "tp-cheap-BER-BKK-2026-12-02T07:05:00+01:00",
@@ -816,28 +816,6 @@
       }
     },
     {
-      "id": "tp-cheap-PRG-CPT-2027-03-04T22:45:00+01:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "PRG",
-      "destination": "CPT",
-      "departure_date": "2027-03-04",
-      "return_date": "2027-03-19",
-      "airline": "W9",
-      "price": 3119.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20CPT%20from%20PRG%20on%202027-03-04%20through%202027-03-19&curr=PLN",
-      "score": 60.0,
-      "score_breakdown": {
-        "price_raw": 3119.0,
-        "days_off": 12,
-        "holiday_count": 0,
-        "in_season": true,
-        "duration_days": 15,
-        "efficiency": 3
-      }
-    },
-    {
       "id": "tp-cheap-BER-CPT-2027-01-16T16:35:00+01:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
@@ -856,6 +834,28 @@
         "holiday_count": 0,
         "in_season": true,
         "duration_days": 9,
+        "efficiency": 3
+      }
+    },
+    {
+      "id": "tp-cheap-PRG-CPT-2027-01-25T20:10:00+01:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "PRG",
+      "destination": "CPT",
+      "departure_date": "2027-01-25",
+      "return_date": "2027-02-07",
+      "airline": "W9",
+      "price": 3205.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20CPT%20from%20PRG%20on%202027-01-25%20through%202027-02-07&curr=PLN",
+      "score": 59.3,
+      "score_breakdown": {
+        "price_raw": 3205.0,
+        "days_off": 10,
+        "holiday_count": 0,
+        "in_season": true,
+        "duration_days": 13,
         "efficiency": 3
       }
     },
@@ -1103,47 +1103,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-10-30",
-      "stats": {
-        "AU": {
-          "avg": 4602.43
-        },
-        "BW": {
-          "avg": 3979.0
-        },
-        "CA": {
-          "avg": 2815.0
-        },
-        "JP": {
-          "avg": 3713.44
-        },
-        "MY": {
-          "avg": 2659.33
-        },
-        "NA": {
-          "avg": 3707.0
-        },
-        "NZ": {
-          "avg": 6411.2
-        },
-        "PE": {
-          "avg": 3897.67
-        },
-        "PH": {
-          "avg": 2954.29
-        },
-        "TH": {
-          "avg": 2695.17
-        },
-        "VN": {
-          "avg": 2687.27
-        },
-        "ZA": {
-          "avg": 3205.23
-        }
-      }
-    },
     {
       "date": "2026-10-31",
       "stats": {
@@ -2309,6 +2268,47 @@
         },
         "ZA": {
           "avg": 3417.31
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "stats": {
+        "AU": {
+          "avg": 4847.0
+        },
+        "BW": {
+          "avg": 5029.0
+        },
+        "CA": {
+          "avg": 3933.0
+        },
+        "JP": {
+          "avg": 3655.0
+        },
+        "MY": {
+          "avg": 2775.5
+        },
+        "NA": {
+          "avg": 3601.0
+        },
+        "NZ": {
+          "avg": 5849.83
+        },
+        "PE": {
+          "avg": 4103.0
+        },
+        "PH": {
+          "avg": 3192.33
+        },
+        "TH": {
+          "avg": 2934.38
+        },
+        "VN": {
+          "avg": 2751.64
+        },
+        "ZA": {
+          "avg": 3423.92
         }
       }
     }
