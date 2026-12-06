@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T19:53:40.081058",
+  "last_updated": "2026-12-06T05:55:11.780996",
   "current_best": [
     {
       "id": "tp-cheap-BUD-HAN-2027-01-19T11:45:00+01:00",
@@ -530,28 +530,6 @@
       }
     },
     {
-      "id": "tp-cheap-KRK-WAW-2026-12-30T12:00:00+01:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "KRK",
-      "destination": "WAW",
-      "departure_date": "2026-12-30",
-      "return_date": "2027-01-03",
-      "airline": "LO",
-      "price": 210.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20WAW%20from%20KRK%20on%202026-12-30%20through%202027-01-03&curr=PLN",
-      "score": 61.0,
-      "score_breakdown": {
-        "price_raw": 210.0,
-        "days_off": 2,
-        "holiday_count": 1,
-        "in_season": false,
-        "duration_days": 4,
-        "efficiency": 2
-      }
-    },
-    {
       "id": "tp-cheap-PRG-MNL-2027-03-03T10:30:00+01:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
@@ -684,46 +662,24 @@
       }
     },
     {
-      "id": "tp-cheap-PRG-BKK-2027-05-10T21:30:00+02:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "PRG",
-      "destination": "BKK",
-      "departure_date": "2027-05-10",
-      "return_date": "2027-05-24",
-      "airline": "G9",
-      "price": 2230.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20PRG%20on%202027-05-10%20through%202027-05-24&curr=PLN",
-      "score": 59.4,
-      "score_breakdown": {
-        "price_raw": 2230.0,
-        "days_off": 11,
-        "holiday_count": 0,
-        "in_season": false,
-        "duration_days": 14,
-        "efficiency": 3
-      }
-    },
-    {
-      "id": "tp-cheap-PRG-HKT-2027-05-10T21:30:00+02:00",
+      "id": "tp-cheap-PRG-HKT-2027-06-01T13:15:00+02:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
       "origin": "PRG",
       "destination": "HKT",
-      "departure_date": "2027-05-10",
-      "return_date": "2027-05-24",
+      "departure_date": "2027-06-01",
+      "return_date": "2027-06-14",
       "airline": "G9",
-      "price": 2230.0,
+      "price": 2239.0,
       "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20HKT%20from%20PRG%20on%202027-05-10%20through%202027-05-24&curr=PLN",
-      "score": 59.4,
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20HKT%20from%20PRG%20on%202027-06-01%20through%202027-06-14&curr=PLN",
+      "score": 59.3,
       "score_breakdown": {
-        "price_raw": 2230.0,
-        "days_off": 11,
+        "price_raw": 2239.0,
+        "days_off": 10,
         "holiday_count": 0,
         "in_season": false,
-        "duration_days": 14,
+        "duration_days": 13,
         "efficiency": 3
       }
     },
@@ -794,6 +750,28 @@
       }
     },
     {
+      "id": "tp-cheap-BER-SYD-2027-03-30T16:35:00+02:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "BER",
+      "destination": "SYD",
+      "departure_date": "2027-03-30",
+      "return_date": "2027-04-20",
+      "airline": "VF",
+      "price": 4347.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20SYD%20from%20BER%20on%202027-03-30%20through%202027-04-20&curr=PLN",
+      "score": 58.8,
+      "score_breakdown": {
+        "price_raw": 4347.0,
+        "days_off": 16,
+        "holiday_count": 0,
+        "in_season": true,
+        "duration_days": 21,
+        "efficiency": 5
+      }
+    },
+    {
       "id": "tp-cheap-PRG-KUL-2027-01-10T13:05:00+01:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
@@ -838,25 +816,25 @@
       }
     },
     {
-      "id": "tp-cheap-VIE-BKK-2027-02-22T22:10:00+01:00",
+      "id": "tp-cheap-VIE-BKK-2027-04-09T13:00:00+02:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
       "origin": "VIE",
       "destination": "BKK",
-      "departure_date": "2027-02-22",
-      "return_date": "2027-03-01",
+      "departure_date": "2027-04-09",
+      "return_date": "2027-04-23",
       "airline": "G9",
-      "price": 2301.0,
+      "price": 2383.0,
       "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20VIE%20on%202027-02-22%20through%202027-03-01&curr=PLN",
-      "score": 57.8,
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20VIE%20on%202027-04-09%20through%202027-04-23&curr=PLN",
+      "score": 58.1,
       "score_breakdown": {
-        "price_raw": 2301.0,
-        "days_off": 6,
+        "price_raw": 2383.0,
+        "days_off": 11,
         "holiday_count": 0,
-        "in_season": true,
-        "duration_days": 7,
-        "efficiency": 1
+        "in_season": false,
+        "duration_days": 14,
+        "efficiency": 3
       }
     },
     {
@@ -948,24 +926,46 @@
       }
     },
     {
-      "id": "tp-cheap-KRK-ATH-2027-01-15T07:05:00+01:00",
+      "id": "tp-cheap-KRK-ALC-2027-03-06T20:35:00+01:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
       "origin": "KRK",
-      "destination": "ATH",
-      "departure_date": "2027-01-15",
-      "return_date": "2027-01-18",
+      "destination": "ALC",
+      "departure_date": "2027-03-06",
+      "return_date": "2027-03-09",
       "airline": "FR",
-      "price": 485.0,
+      "price": 318.0,
       "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20ATH%20from%20KRK%20on%202027-01-15%20through%202027-01-18&curr=PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20ALC%20from%20KRK%20on%202027-03-06%20through%202027-03-09&curr=PLN",
       "score": 56.5,
       "score_breakdown": {
-        "price_raw": 485.0,
+        "price_raw": 318.0,
         "days_off": 2,
         "holiday_count": 0,
         "in_season": false,
         "duration_days": 3,
+        "efficiency": 1
+      }
+    },
+    {
+      "id": "tp-cheap-KRK-ATH-2027-01-29T15:00:00+01:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "KRK",
+      "destination": "ATH",
+      "departure_date": "2027-01-29",
+      "return_date": "2027-01-31",
+      "airline": "FR",
+      "price": 415.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20ATH%20from%20KRK%20on%202027-01-29%20through%202027-01-31&curr=PLN",
+      "score": 56.5,
+      "score_breakdown": {
+        "price_raw": 415.0,
+        "days_off": 1,
+        "holiday_count": 0,
+        "in_season": false,
+        "duration_days": 2,
         "efficiency": 1
       }
     },
@@ -1103,47 +1103,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-06",
-      "stats": {
-        "AU": {
-          "avg": 4814.2
-        },
-        "BW": {
-          "avg": 3441.0
-        },
-        "CA": {
-          "avg": 3897.2
-        },
-        "JP": {
-          "avg": 3386.38
-        },
-        "MY": {
-          "avg": 2526.0
-        },
-        "NA": {
-          "avg": 4177.25
-        },
-        "NZ": {
-          "avg": 6761.33
-        },
-        "PE": {
-          "avg": 4750.0
-        },
-        "PH": {
-          "avg": 3415.9
-        },
-        "TH": {
-          "avg": 2905.24
-        },
-        "VN": {
-          "avg": 2756.85
-        },
-        "ZA": {
-          "avg": 4044.82
-        }
-      }
-    },
     {
       "date": "2026-11-07",
       "stats": {
@@ -2294,6 +2253,44 @@
         },
         "TH": {
           "avg": 3169.72
+        },
+        "VN": {
+          "avg": 2789.92
+        },
+        "ZA": {
+          "avg": 2958.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "stats": {
+        "AU": {
+          "avg": 4878.0
+        },
+        "CA": {
+          "avg": 3291.38
+        },
+        "JP": {
+          "avg": 3437.86
+        },
+        "MY": {
+          "avg": 2870.5
+        },
+        "NA": {
+          "avg": 3426.0
+        },
+        "NZ": {
+          "avg": 5316.2
+        },
+        "PE": {
+          "avg": 4640.25
+        },
+        "PH": {
+          "avg": 3401.14
+        },
+        "TH": {
+          "avg": 3176.83
         },
         "VN": {
           "avg": 2789.92
