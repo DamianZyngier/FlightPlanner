@@ -1,50 +1,6 @@
 {
-  "last_updated": "2026-12-10T13:06:16.208810",
+  "last_updated": "2026-12-11T08:54:08.786105",
   "current_best": [
-    {
-      "id": "tp-cheap-BER-BKK-2027-02-20T13:40:00+01:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "BER",
-      "destination": "BKK",
-      "departure_date": "2027-02-20",
-      "return_date": "2027-03-21",
-      "airline": "VF",
-      "price": 2692.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20BER%20on%202027-02-20%20through%202027-03-21&curr=PLN",
-      "score": 80.1,
-      "score_breakdown": {
-        "price_raw": 2692.0,
-        "days_off": 20,
-        "holiday_count": 0,
-        "in_season": true,
-        "duration_days": 29,
-        "efficiency": 9
-      }
-    },
-    {
-      "id": "tp-cheap-BER-HAN-2027-02-09T15:25:00+01:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "BER",
-      "destination": "HAN",
-      "departure_date": "2027-02-09",
-      "return_date": "2027-03-09",
-      "airline": "PC",
-      "price": 2816.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20HAN%20from%20BER%20on%202027-02-09%20through%202027-03-09&curr=PLN",
-      "score": 79.0,
-      "score_breakdown": {
-        "price_raw": 2816.0,
-        "days_off": 21,
-        "holiday_count": 0,
-        "in_season": true,
-        "duration_days": 28,
-        "efficiency": 7
-      }
-    },
     {
       "id": "tp-cheap-WAW-JNB-2027-01-21T19:05:00+01:00",
       "source": "Travelpayouts-Cheap",
@@ -65,28 +21,6 @@
         "in_season": true,
         "duration_days": 48,
         "efficiency": 13
-      }
-    },
-    {
-      "id": "tp-cheap-BUD-BKK-2027-03-06T11:45:00+01:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "BUD",
-      "destination": "BKK",
-      "departure_date": "2027-03-06",
-      "return_date": "2027-03-22",
-      "airline": "CZ",
-      "price": 2375.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20BUD%20on%202027-03-06%20through%202027-03-22&curr=PLN",
-      "score": 75.2,
-      "score_breakdown": {
-        "price_raw": 2375.0,
-        "days_off": 11,
-        "holiday_count": 0,
-        "in_season": true,
-        "duration_days": 16,
-        "efficiency": 5
       }
     },
     {
@@ -112,6 +46,28 @@
       }
     },
     {
+      "id": "tp-cheap-WAW-MNL-2027-10-02T11:50:00+02:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "WAW",
+      "destination": "MNL",
+      "departure_date": "2027-10-02",
+      "return_date": "2027-11-03",
+      "airline": "EY",
+      "price": 2618.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20MNL%20from%20WAW%20on%202027-10-02%20through%202027-11-03&curr=PLN",
+      "score": 72.7,
+      "score_breakdown": {
+        "price_raw": 2618.0,
+        "days_off": 22,
+        "holiday_count": 1,
+        "in_season": false,
+        "duration_days": 32,
+        "efficiency": 10
+      }
+    },
+    {
       "id": "tp-cheap-VIE-HAN-2027-01-26T10:00:00+01:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
@@ -134,20 +90,42 @@
       }
     },
     {
-      "id": "tp-cheap-VIE-WDH-2027-07-01T09:25:00+02:00",
+      "id": "tp-cheap-PRG-WDH-2027-06-19T17:10:00+02:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "PRG",
+      "destination": "WDH",
+      "departure_date": "2027-06-19",
+      "return_date": "2027-07-07",
+      "airline": "DE",
+      "price": 3005.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20WDH%20from%20PRG%20on%202027-06-19%20through%202027-07-07&curr=PLN",
+      "score": 70.0,
+      "score_breakdown": {
+        "price_raw": 3005.0,
+        "days_off": 13,
+        "holiday_count": 0,
+        "in_season": true,
+        "duration_days": 18,
+        "efficiency": 5
+      }
+    },
+    {
+      "id": "tp-cheap-VIE-WDH-2027-06-19T16:45:00+02:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
       "origin": "VIE",
       "destination": "WDH",
-      "departure_date": "2027-07-01",
-      "return_date": "2027-07-19",
-      "airline": "OS",
-      "price": 3113.0,
+      "departure_date": "2027-06-19",
+      "return_date": "2027-07-07",
+      "airline": "DE",
+      "price": 3109.0,
       "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20WDH%20from%20VIE%20on%202027-07-01%20through%202027-07-19&curr=PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20WDH%20from%20VIE%20on%202027-06-19%20through%202027-07-07&curr=PLN",
       "score": 69.1,
       "score_breakdown": {
-        "price_raw": 3113.0,
+        "price_raw": 3109.0,
         "days_off": 13,
         "holiday_count": 0,
         "in_season": true,
@@ -266,25 +244,47 @@
       }
     },
     {
-      "id": "tp-cheap-KTW-BKK-2026-12-26T22:05:00+01:00",
+      "id": "tp-cheap-BUD-WDH-2027-06-19T16:45:00+02:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
-      "origin": "KTW",
-      "destination": "BKK",
-      "departure_date": "2026-12-26",
-      "return_date": "2027-01-10",
-      "airline": "G9",
-      "price": 4376.0,
+      "origin": "BUD",
+      "destination": "WDH",
+      "departure_date": "2027-06-19",
+      "return_date": "2027-07-07",
+      "airline": "DE",
+      "price": 3260.0,
       "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20KTW%20on%202026-12-26%20through%202027-01-10&curr=PLN",
-      "score": 66.0,
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20WDH%20from%20BUD%20on%202027-06-19%20through%202027-07-07&curr=PLN",
+      "score": 67.8,
       "score_breakdown": {
-        "price_raw": 4376.0,
-        "days_off": 8,
-        "holiday_count": 3,
+        "price_raw": 3260.0,
+        "days_off": 13,
+        "holiday_count": 0,
         "in_season": true,
-        "duration_days": 15,
-        "efficiency": 7
+        "duration_days": 18,
+        "efficiency": 5
+      }
+    },
+    {
+      "id": "tp-cheap-BER-WDH-2027-06-19T17:10:00+02:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "BER",
+      "destination": "WDH",
+      "departure_date": "2027-06-19",
+      "return_date": "2027-07-07",
+      "airline": "DE",
+      "price": 3304.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20WDH%20from%20BER%20on%202027-06-19%20through%202027-07-07&curr=PLN",
+      "score": 67.5,
+      "score_breakdown": {
+        "price_raw": 3304.0,
+        "days_off": 13,
+        "holiday_count": 0,
+        "in_season": true,
+        "duration_days": 18,
+        "efficiency": 5
       }
     },
     {
@@ -310,22 +310,44 @@
       }
     },
     {
-      "id": "tp-cheap-PRG-CPT-2027-04-18T17:10:00+02:00",
+      "id": "tp-cheap-BUD-BKK-2027-03-11T11:45:00+01:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "BUD",
+      "destination": "BKK",
+      "departure_date": "2027-03-11",
+      "return_date": "2027-03-22",
+      "airline": "CZ",
+      "price": 2450.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20BUD%20on%202027-03-11%20through%202027-03-22&curr=PLN",
+      "score": 65.6,
+      "score_breakdown": {
+        "price_raw": 2450.0,
+        "days_off": 8,
+        "holiday_count": 0,
+        "in_season": true,
+        "duration_days": 11,
+        "efficiency": 3
+      }
+    },
+    {
+      "id": "tp-cheap-PRG-CPT-2027-04-27T17:10:00+02:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
       "origin": "PRG",
       "destination": "CPT",
-      "departure_date": "2027-04-18",
-      "return_date": "2027-05-02",
+      "departure_date": "2027-04-27",
+      "return_date": "2027-05-11",
       "airline": "DE",
-      "price": 2076.0,
+      "price": 2097.0,
       "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20CPT%20from%20PRG%20on%202027-04-18%20through%202027-05-02&curr=PLN",
-      "score": 65.2,
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20CPT%20from%20PRG%20on%202027-04-27%20through%202027-05-11&curr=PLN",
+      "score": 65.0,
       "score_breakdown": {
-        "price_raw": 2076.0,
+        "price_raw": 2097.0,
         "days_off": 10,
-        "holiday_count": 1,
+        "holiday_count": 2,
         "in_season": false,
         "duration_days": 14,
         "efficiency": 4
@@ -362,12 +384,12 @@
       "departure_date": "2027-02-02",
       "return_date": "2027-02-14",
       "airline": "FM",
-      "price": 2588.0,
+      "price": 2632.0,
       "currency": "PLN",
       "link": "https://www.google.com/travel/flights?q=Flights%20to%20KUL%20from%20BUD%20on%202027-02-02%20through%202027-02-14&curr=PLN",
-      "score": 64.4,
+      "score": 64.1,
       "score_breakdown": {
-        "price_raw": 2588.0,
+        "price_raw": 2632.0,
         "days_off": 9,
         "holiday_count": 0,
         "in_season": true,
@@ -376,25 +398,25 @@
       }
     },
     {
-      "id": "tp-cheap-WAW-MNL-2027-04-23T11:50:00+02:00",
+      "id": "tp-cheap-KTW-BKK-2026-12-25T05:40:00+01:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
-      "origin": "WAW",
-      "destination": "MNL",
-      "departure_date": "2027-04-23",
-      "return_date": "2027-05-02",
-      "airline": "EY",
-      "price": 2644.0,
+      "origin": "KTW",
+      "destination": "BKK",
+      "departure_date": "2026-12-25",
+      "return_date": "2027-01-07",
+      "airline": "LO",
+      "price": 4251.0,
       "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20MNL%20from%20WAW%20on%202027-04-23%20through%202027-05-02&curr=PLN",
-      "score": 64.0,
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20KTW%20on%202026-12-25%20through%202027-01-07&curr=PLN",
+      "score": 64.1,
       "score_breakdown": {
-        "price_raw": 2644.0,
-        "days_off": 6,
-        "holiday_count": 1,
+        "price_raw": 4251.0,
+        "days_off": 7,
+        "holiday_count": 4,
         "in_season": true,
-        "duration_days": 9,
-        "efficiency": 3
+        "duration_days": 13,
+        "efficiency": 6
       }
     },
     {
@@ -464,24 +486,68 @@
       }
     },
     {
-      "id": "tp-cheap-BER-SGN-2027-03-03T12:20:00+01:00",
+      "id": "tp-cheap-BER-HAN-2027-01-15T18:55:00+01:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "BER",
+      "destination": "HAN",
+      "departure_date": "2027-01-15",
+      "return_date": "2027-01-29",
+      "airline": "W4",
+      "price": 2809.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20HAN%20from%20BER%20on%202027-01-15%20through%202027-01-29&curr=PLN",
+      "score": 62.6,
+      "score_breakdown": {
+        "price_raw": 2809.0,
+        "days_off": 11,
+        "holiday_count": 0,
+        "in_season": true,
+        "duration_days": 14,
+        "efficiency": 3
+      }
+    },
+    {
+      "id": "tp-cheap-BER-SGN-2027-03-01T09:10:00+01:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
       "origin": "BER",
       "destination": "SGN",
-      "departure_date": "2027-03-03",
+      "departure_date": "2027-03-01",
       "return_date": "2027-03-15",
-      "airline": "EW",
-      "price": 2828.0,
+      "airline": "PC",
+      "price": 2843.0,
       "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20SGN%20from%20BER%20on%202027-03-03%20through%202027-03-15&curr=PLN",
-      "score": 62.4,
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20SGN%20from%20BER%20on%202027-03-01%20through%202027-03-15&curr=PLN",
+      "score": 62.3,
       "score_breakdown": {
-        "price_raw": 2828.0,
-        "days_off": 9,
+        "price_raw": 2843.0,
+        "days_off": 11,
         "holiday_count": 0,
         "in_season": true,
-        "duration_days": 12,
+        "duration_days": 14,
+        "efficiency": 3
+      }
+    },
+    {
+      "id": "tp-cheap-VIE-DAD-2027-03-02T10:00:00+01:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "VIE",
+      "destination": "DAD",
+      "departure_date": "2027-03-02",
+      "return_date": "2027-03-17",
+      "airline": "TR",
+      "price": 2940.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20DAD%20from%20VIE%20on%202027-03-02%20through%202027-03-17&curr=PLN",
+      "score": 61.5,
+      "score_breakdown": {
+        "price_raw": 2940.0,
+        "days_off": 12,
+        "holiday_count": 0,
+        "in_season": true,
+        "duration_days": 15,
         "efficiency": 3
       }
     },
@@ -508,28 +574,6 @@
       }
     },
     {
-      "id": "tp-cheap-VIE-DAD-2027-03-02T10:00:00+01:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "VIE",
-      "destination": "DAD",
-      "departure_date": "2027-03-02",
-      "return_date": "2027-03-17",
-      "airline": "SQ",
-      "price": 2967.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20DAD%20from%20VIE%20on%202027-03-02%20through%202027-03-17&curr=PLN",
-      "score": 61.3,
-      "score_breakdown": {
-        "price_raw": 2967.0,
-        "days_off": 12,
-        "holiday_count": 0,
-        "in_season": true,
-        "duration_days": 15,
-        "efficiency": 3
-      }
-    },
-    {
       "id": "tp-cheap-KRK-KUT-2027-01-06T06:00:00+01:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
@@ -538,12 +582,12 @@
       "departure_date": "2027-01-06",
       "return_date": "2027-01-10",
       "airline": "W6",
-      "price": 767.0,
+      "price": 780.0,
       "currency": "PLN",
       "link": "https://www.google.com/travel/flights?q=Flights%20to%20KUT%20from%20KRK%20on%202027-01-06%20through%202027-01-10&curr=PLN",
       "score": 61.0,
       "score_breakdown": {
-        "price_raw": 767.0,
+        "price_raw": 780.0,
         "days_off": 2,
         "holiday_count": 1,
         "in_season": false,
@@ -626,12 +670,12 @@
       "departure_date": "2026-12-25",
       "return_date": "2026-12-28",
       "airline": "W6",
-      "price": 159.0,
+      "price": 161.0,
       "currency": "PLN",
       "link": "https://www.google.com/travel/flights?q=Flights%20to%20SVG%20from%20KRK%20on%202026-12-25%20through%202026-12-28&curr=PLN",
       "score": 61.0,
       "score_breakdown": {
-        "price_raw": 159.0,
+        "price_raw": 161.0,
         "days_off": 1,
         "holiday_count": 2,
         "in_season": false,
@@ -728,28 +772,6 @@
       }
     },
     {
-      "id": "tp-cheap-VIE-BKK-2027-02-24T18:00:00+01:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "VIE",
-      "destination": "BKK",
-      "departure_date": "2027-02-24",
-      "return_date": "2027-03-04",
-      "airline": "RJ",
-      "price": 2162.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20VIE%20on%202027-02-24%20through%202027-03-04&curr=PLN",
-      "score": 59.0,
-      "score_breakdown": {
-        "price_raw": 2162.0,
-        "days_off": 7,
-        "holiday_count": 0,
-        "in_season": true,
-        "duration_days": 8,
-        "efficiency": 1
-      }
-    },
-    {
       "id": "tp-cheap-BER-TYO-2027-01-27T13:25:00+01:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
@@ -790,6 +812,28 @@
         "holiday_count": 0,
         "in_season": true,
         "duration_days": 21,
+        "efficiency": 5
+      }
+    },
+    {
+      "id": "tp-cheap-KRK-TYO-2027-11-13T19:25:00+01:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "KRK",
+      "destination": "TYO",
+      "departure_date": "2027-11-13",
+      "return_date": "2027-11-28",
+      "airline": "TK",
+      "price": 4360.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20TYO%20from%20KRK%20on%202027-11-13%20through%202027-11-28&curr=PLN",
+      "score": 58.7,
+      "score_breakdown": {
+        "price_raw": 4360.0,
+        "days_off": 10,
+        "holiday_count": 0,
+        "in_season": true,
+        "duration_days": 15,
         "efficiency": 5
       }
     },
@@ -860,6 +904,28 @@
       }
     },
     {
+      "id": "tp-cheap-VIE-BKK-2027-02-24T18:00:00+01:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "VIE",
+      "destination": "BKK",
+      "departure_date": "2027-02-24",
+      "return_date": "2027-03-04",
+      "airline": "RJ",
+      "price": 2291.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20VIE%20on%202027-02-24%20through%202027-03-04&curr=PLN",
+      "score": 57.9,
+      "score_breakdown": {
+        "price_raw": 2291.0,
+        "days_off": 7,
+        "holiday_count": 0,
+        "in_season": true,
+        "duration_days": 8,
+        "efficiency": 1
+      }
+    },
+    {
       "id": "tp-cheap-BUD-MEL-2027-04-26T12:30:00+02:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
@@ -904,25 +970,25 @@
       }
     },
     {
-      "id": "tp-cheap-VIE-MEL-2027-01-10T10:00:00+01:00",
+      "id": "tp-cheap-WAW-HKT-2027-02-21T08:40:00+01:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
-      "origin": "VIE",
-      "destination": "MEL",
-      "departure_date": "2027-01-10",
-      "return_date": "2027-02-01",
-      "airline": "TR",
-      "price": 5036.0,
+      "origin": "WAW",
+      "destination": "HKT",
+      "departure_date": "2027-02-21",
+      "return_date": "2027-03-04",
+      "airline": "W4",
+      "price": 2885.0,
       "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20MEL%20from%20VIE%20on%202027-01-10%20through%202027-02-01&curr=PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20HKT%20from%20WAW%20on%202027-02-21%20through%202027-03-04&curr=PLN",
       "score": 57.5,
       "score_breakdown": {
-        "price_raw": 5036.0,
-        "days_off": 16,
+        "price_raw": 2885.0,
+        "days_off": 9,
         "holiday_count": 0,
         "in_season": true,
-        "duration_days": 22,
-        "efficiency": 6
+        "duration_days": 11,
+        "efficiency": 2
       }
     },
     {
@@ -948,28 +1014,6 @@
       }
     },
     {
-      "id": "tp-cheap-VIE-JNB-2027-02-08T22:30:00+01:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "VIE",
-      "destination": "JNB",
-      "departure_date": "2027-02-08",
-      "return_date": "2027-02-16",
-      "airline": "ET",
-      "price": 2364.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20JNB%20from%20VIE%20on%202027-02-08%20through%202027-02-16&curr=PLN",
-      "score": 57.3,
-      "score_breakdown": {
-        "price_raw": 2364.0,
-        "days_off": 7,
-        "holiday_count": 0,
-        "in_season": true,
-        "duration_days": 8,
-        "efficiency": 1
-      }
-    },
-    {
       "id": "tp-cheap-WAW-CEB-2027-02-25T15:15:00+01:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
@@ -989,6 +1033,28 @@
         "in_season": true,
         "duration_days": 10,
         "efficiency": 3
+      }
+    },
+    {
+      "id": "tp-cheap-VIE-SYD-2027-04-08T10:25:00+02:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "VIE",
+      "destination": "SYD",
+      "departure_date": "2027-04-08",
+      "return_date": "2027-04-24",
+      "airline": "TR",
+      "price": 4028.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20SYD%20from%20VIE%20on%202027-04-08%20through%202027-04-24&curr=PLN",
+      "score": 56.9,
+      "score_breakdown": {
+        "price_raw": 4028.0,
+        "days_off": 12,
+        "holiday_count": 0,
+        "in_season": true,
+        "duration_days": 16,
+        "efficiency": 4
       }
     },
     {
@@ -1022,128 +1088,21 @@
       "departure_date": "2027-02-19",
       "return_date": "2027-02-21",
       "airline": "FR",
-      "price": 205.0,
+      "price": 208.0,
       "currency": "PLN",
       "link": "https://www.google.com/travel/flights?q=Flights%20to%20ABZ%20from%20KRK%20on%202027-02-19%20through%202027-02-21&curr=PLN",
       "score": 56.5,
       "score_breakdown": {
-        "price_raw": 205.0,
+        "price_raw": 208.0,
         "days_off": 1,
         "holiday_count": 0,
         "in_season": false,
         "duration_days": 2,
-        "efficiency": 1
-      }
-    },
-    {
-      "id": "tp-cheap-KRK-AMS-2027-01-23T22:45:00+01:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "KRK",
-      "destination": "AMS",
-      "departure_date": "2027-01-23",
-      "return_date": "2027-01-24",
-      "airline": "FR",
-      "price": 648.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20AMS%20from%20KRK%20on%202027-01-23%20through%202027-01-24&curr=PLN",
-      "score": 56.5,
-      "score_breakdown": {
-        "price_raw": 648.0,
-        "days_off": 0,
-        "holiday_count": 0,
-        "in_season": false,
-        "duration_days": 1,
-        "efficiency": 1
-      }
-    },
-    {
-      "id": "tp-cheap-KRK-ATH-2027-01-29T15:00:00+01:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "KRK",
-      "destination": "ATH",
-      "departure_date": "2027-01-29",
-      "return_date": "2027-01-31",
-      "airline": "FR",
-      "price": 415.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20ATH%20from%20KRK%20on%202027-01-29%20through%202027-01-31&curr=PLN",
-      "score": 56.5,
-      "score_breakdown": {
-        "price_raw": 415.0,
-        "days_off": 1,
-        "holiday_count": 0,
-        "in_season": false,
-        "duration_days": 2,
-        "efficiency": 1
-      }
-    },
-    {
-      "id": "tp-cheap-KRK-BDS-2027-01-29T17:30:00+01:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "KRK",
-      "destination": "BDS",
-      "departure_date": "2027-01-29",
-      "return_date": "2027-02-01",
-      "airline": "FR",
-      "price": 495.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20BDS%20from%20KRK%20on%202027-01-29%20through%202027-02-01&curr=PLN",
-      "score": 56.5,
-      "score_breakdown": {
-        "price_raw": 495.0,
-        "days_off": 2,
-        "holiday_count": 0,
-        "in_season": false,
-        "duration_days": 3,
         "efficiency": 1
       }
     }
   ],
   "history": [
-    {
-      "date": "2026-11-11",
-      "stats": {
-        "AU": {
-          "avg": 4508.42
-        },
-        "BW": {
-          "avg": 3804.5
-        },
-        "CA": {
-          "avg": 4108.4
-        },
-        "JP": {
-          "avg": 3510.71
-        },
-        "MY": {
-          "avg": 2863.5
-        },
-        "NA": {
-          "avg": 4573.75
-        },
-        "NZ": {
-          "avg": 6692.4
-        },
-        "PE": {
-          "avg": 4233.75
-        },
-        "PH": {
-          "avg": 3176.0
-        },
-        "TH": {
-          "avg": 2629.18
-        },
-        "VN": {
-          "avg": 2868.5
-        },
-        "ZA": {
-          "avg": 3580.21
-        }
-      }
-    },
     {
       "date": "2026-11-12",
       "stats": {
@@ -2285,6 +2244,44 @@
         },
         "ZA": {
           "avg": 2990.27
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "stats": {
+        "AU": {
+          "avg": 4254.56
+        },
+        "CA": {
+          "avg": 3624.71
+        },
+        "JP": {
+          "avg": 3567.62
+        },
+        "MY": {
+          "avg": 2737.2
+        },
+        "NA": {
+          "avg": 3169.5
+        },
+        "NZ": {
+          "avg": 5733.0
+        },
+        "PE": {
+          "avg": 4721.57
+        },
+        "PH": {
+          "avg": 3110.0
+        },
+        "TH": {
+          "avg": 2989.59
+        },
+        "VN": {
+          "avg": 2881.0
+        },
+        "ZA": {
+          "avg": 2991.11
         }
       }
     }
