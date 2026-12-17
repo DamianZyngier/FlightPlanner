@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T23:45:52.335689",
+  "last_updated": "2026-12-17T04:44:02.848965",
   "current_best": [
     {
       "id": "tp-cheap-VIE-JNB-2027-03-01T22:30:00+01:00",
@@ -68,25 +68,25 @@
       }
     },
     {
-      "id": "tp-cheap-PRG-BKK-2027-04-24T13:15:00+02:00",
+      "id": "tp-cheap-PRG-BKK-2027-04-04T13:15:00+02:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
       "origin": "PRG",
       "destination": "BKK",
-      "departure_date": "2027-04-24",
-      "return_date": "2027-05-24",
+      "departure_date": "2027-04-04",
+      "return_date": "2027-05-04",
       "airline": "G9",
-      "price": 2220.0,
+      "price": 2233.0,
       "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20PRG%20on%202027-04-24%20through%202027-05-24&curr=PLN",
-      "score": 76.0,
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20PRG%20on%202027-04-04%20through%202027-05-04&curr=PLN",
+      "score": 75.9,
       "score_breakdown": {
-        "price_raw": 2220.0,
-        "days_off": 20,
+        "price_raw": 2233.0,
+        "days_off": 21,
         "holiday_count": 2,
         "in_season": false,
         "duration_days": 30,
-        "efficiency": 10
+        "efficiency": 9
       }
     },
     {
@@ -706,28 +706,6 @@
       }
     },
     {
-      "id": "tp-cheap-BER-SYD-2027-03-18T09:25:00+01:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "BER",
-      "destination": "SYD",
-      "departure_date": "2027-03-18",
-      "return_date": "2027-04-08",
-      "airline": "JU",
-      "price": 4451.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20SYD%20from%20BER%20on%202027-03-18%20through%202027-04-08&curr=PLN",
-      "score": 62.4,
-      "score_breakdown": {
-        "price_raw": 4451.0,
-        "days_off": 15,
-        "holiday_count": 2,
-        "in_season": true,
-        "duration_days": 21,
-        "efficiency": 6
-      }
-    },
-    {
       "id": "tp-cheap-WAW-DAD-2027-01-18T10:30:00+01:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
@@ -747,6 +725,28 @@
         "in_season": true,
         "duration_days": 14,
         "efficiency": 3
+      }
+    },
+    {
+      "id": "tp-cheap-BER-SYD-2027-03-18T09:25:00+01:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "BER",
+      "destination": "SYD",
+      "departure_date": "2027-03-18",
+      "return_date": "2027-04-08",
+      "airline": "JU",
+      "price": 4563.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20SYD%20from%20BER%20on%202027-03-18%20through%202027-04-08&curr=PLN",
+      "score": 61.5,
+      "score_breakdown": {
+        "price_raw": 4563.0,
+        "days_off": 15,
+        "holiday_count": 2,
+        "in_season": true,
+        "duration_days": 21,
+        "efficiency": 6
       }
     },
     {
@@ -1103,44 +1103,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-17",
-      "stats": {
-        "AU": {
-          "avg": 4556.5
-        },
-        "CA": {
-          "avg": 2544.0
-        },
-        "JP": {
-          "avg": 3417.11
-        },
-        "MY": {
-          "avg": 3096.33
-        },
-        "NA": {
-          "avg": 3715.67
-        },
-        "NZ": {
-          "avg": 5829.6
-        },
-        "PE": {
-          "avg": 3931.75
-        },
-        "PH": {
-          "avg": 3144.25
-        },
-        "TH": {
-          "avg": 2897.79
-        },
-        "VN": {
-          "avg": 2732.36
-        },
-        "ZA": {
-          "avg": 2607.0
-        }
-      }
-    },
     {
       "date": "2026-11-18",
       "stats": {
@@ -2285,6 +2247,47 @@
         },
         "ZA": {
           "avg": 2970.78
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "stats": {
+        "AU": {
+          "avg": 4533.07
+        },
+        "BW": {
+          "avg": 4001.0
+        },
+        "CA": {
+          "avg": 4095.33
+        },
+        "JP": {
+          "avg": 3729.2
+        },
+        "MY": {
+          "avg": 2714.2
+        },
+        "NA": {
+          "avg": 3154.75
+        },
+        "NZ": {
+          "avg": 5765.83
+        },
+        "PE": {
+          "avg": 3994.5
+        },
+        "PH": {
+          "avg": 3248.7
+        },
+        "TH": {
+          "avg": 2673.58
+        },
+        "VN": {
+          "avg": 2993.65
+        },
+        "ZA": {
+          "avg": 2894.38
         }
       }
     }
