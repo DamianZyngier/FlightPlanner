@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T03:56:25.699721",
+  "last_updated": "2026-12-19T11:30:34.359599",
   "current_best": [
     {
       "id": "tp-cheap-WAW-JNB-2027-01-21T19:05:00+01:00",
@@ -186,12 +186,12 @@
       "departure_date": "2027-05-04",
       "return_date": "2027-05-24",
       "airline": "TR",
-      "price": 2614.0,
+      "price": 2598.0,
       "currency": "PLN",
       "link": "https://www.google.com/travel/flights?q=Flights%20to%20MNL%20from%20VIE%20on%202027-05-04%20through%202027-05-24&curr=PLN",
-      "score": 73.2,
+      "score": 73.3,
       "score_breakdown": {
-        "price_raw": 2614.0,
+        "price_raw": 2598.0,
         "days_off": 15,
         "holiday_count": 0,
         "in_season": true,
@@ -376,6 +376,50 @@
       }
     },
     {
+      "id": "tp-cheap-BER-SGN-2027-04-20T16:30:00+02:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "BER",
+      "destination": "SGN",
+      "departure_date": "2027-04-20",
+      "return_date": "2027-05-04",
+      "airline": "QR",
+      "price": 2679.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20SGN%20from%20BER%20on%202027-04-20%20through%202027-05-04&curr=PLN",
+      "score": 68.2,
+      "score_breakdown": {
+        "price_raw": 2679.0,
+        "days_off": 10,
+        "holiday_count": 2,
+        "in_season": true,
+        "duration_days": 14,
+        "efficiency": 4
+      }
+    },
+    {
+      "id": "tp-cheap-PRG-HAN-2027-03-06T20:35:00+01:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "PRG",
+      "destination": "HAN",
+      "departure_date": "2027-03-06",
+      "return_date": "2027-03-20",
+      "airline": "VJ",
+      "price": 2674.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20HAN%20from%20PRG%20on%202027-03-06%20through%202027-03-20&curr=PLN",
+      "score": 68.2,
+      "score_breakdown": {
+        "price_raw": 2674.0,
+        "days_off": 10,
+        "holiday_count": 0,
+        "in_season": true,
+        "duration_days": 14,
+        "efficiency": 4
+      }
+    },
+    {
       "id": "tp-cheap-PRG-SGN-2027-01-20T06:00:00+01:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
@@ -395,50 +439,6 @@
         "in_season": true,
         "duration_days": 20,
         "efficiency": 5
-      }
-    },
-    {
-      "id": "tp-cheap-BER-HAN-2027-04-20T09:40:00+02:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "BER",
-      "destination": "HAN",
-      "departure_date": "2027-04-20",
-      "return_date": "2027-05-04",
-      "airline": "IB",
-      "price": 2691.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20HAN%20from%20BER%20on%202027-04-20%20through%202027-05-04&curr=PLN",
-      "score": 68.1,
-      "score_breakdown": {
-        "price_raw": 2691.0,
-        "days_off": 10,
-        "holiday_count": 2,
-        "in_season": true,
-        "duration_days": 14,
-        "efficiency": 4
-      }
-    },
-    {
-      "id": "tp-cheap-BER-SGN-2027-04-20T16:30:00+02:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "BER",
-      "destination": "SGN",
-      "departure_date": "2027-04-20",
-      "return_date": "2027-05-04",
-      "airline": "QR",
-      "price": 2705.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20SGN%20from%20BER%20on%202027-04-20%20through%202027-05-04&curr=PLN",
-      "score": 68.0,
-      "score_breakdown": {
-        "price_raw": 2705.0,
-        "days_off": 10,
-        "holiday_count": 2,
-        "in_season": true,
-        "duration_days": 14,
-        "efficiency": 4
       }
     },
     {
@@ -505,6 +505,28 @@
         "in_season": true,
         "duration_days": 18,
         "efficiency": 5
+      }
+    },
+    {
+      "id": "tp-cheap-BER-HAN-2027-04-20T16:30:00+02:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "BER",
+      "destination": "HAN",
+      "departure_date": "2027-04-20",
+      "return_date": "2027-05-04",
+      "airline": "EY",
+      "price": 2746.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20HAN%20from%20BER%20on%202027-04-20%20through%202027-05-04&curr=PLN",
+      "score": 67.6,
+      "score_breakdown": {
+        "price_raw": 2746.0,
+        "days_off": 10,
+        "holiday_count": 2,
+        "in_season": true,
+        "duration_days": 14,
+        "efficiency": 4
       }
     },
     {
@@ -750,6 +772,28 @@
       }
     },
     {
+      "id": "tp-cheap-VIE-KUL-2027-04-29T13:00:00+02:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "VIE",
+      "destination": "KUL",
+      "departure_date": "2027-04-29",
+      "return_date": "2027-05-10",
+      "airline": "G9",
+      "price": 2408.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20KUL%20from%20VIE%20on%202027-04-29%20through%202027-05-10&curr=PLN",
+      "score": 62.4,
+      "score_breakdown": {
+        "price_raw": 2408.0,
+        "days_off": 7,
+        "holiday_count": 2,
+        "in_season": false,
+        "duration_days": 11,
+        "efficiency": 4
+      }
+    },
+    {
       "id": "tp-cheap-WAW-DAD-2027-01-18T10:30:00+01:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
@@ -794,28 +838,6 @@
       }
     },
     {
-      "id": "tp-cheap-VIE-KUL-2027-04-29T13:00:00+02:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "VIE",
-      "destination": "KUL",
-      "departure_date": "2027-04-29",
-      "return_date": "2027-05-10",
-      "airline": "G9",
-      "price": 2507.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20KUL%20from%20VIE%20on%202027-04-29%20through%202027-05-10&curr=PLN",
-      "score": 61.6,
-      "score_breakdown": {
-        "price_raw": 2507.0,
-        "days_off": 7,
-        "holiday_count": 2,
-        "in_season": false,
-        "duration_days": 11,
-        "efficiency": 4
-      }
-    },
-    {
       "id": "tp-cheap-VIE-SGN-2027-05-22T10:25:00+02:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
@@ -824,12 +846,12 @@
       "departure_date": "2027-05-22",
       "return_date": "2027-06-02",
       "airline": "TR",
-      "price": 2546.0,
+      "price": 2504.0,
       "currency": "PLN",
       "link": "https://www.google.com/travel/flights?q=Flights%20to%20SGN%20from%20VIE%20on%202027-05-22%20through%202027-06-02&curr=PLN",
-      "score": 61.3,
+      "score": 61.6,
       "score_breakdown": {
-        "price_raw": 2546.0,
+        "price_raw": 2504.0,
         "days_off": 7,
         "holiday_count": 1,
         "in_season": false,
@@ -1077,28 +1099,6 @@
         "in_season": true,
         "duration_days": 13,
         "efficiency": 3
-      }
-    },
-    {
-      "id": "tp-cheap-WAW-MNL-2027-04-22T11:50:00+02:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "WAW",
-      "destination": "MNL",
-      "departure_date": "2027-04-22",
-      "return_date": "2027-05-01",
-      "airline": "EY",
-      "price": 2670.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20MNL%20from%20WAW%20on%202027-04-22%20through%202027-05-01&curr=PLN",
-      "score": 59.2,
-      "score_breakdown": {
-        "price_raw": 2670.0,
-        "days_off": 7,
-        "holiday_count": 1,
-        "in_season": true,
-        "duration_days": 9,
-        "efficiency": 2
       }
     }
   ],
@@ -2260,7 +2260,7 @@
       "date": "2026-12-19",
       "stats": {
         "AU": {
-          "avg": 4547.46
+          "avg": 4584.46
         },
         "BW": {
           "avg": 4001.0
@@ -2269,10 +2269,10 @@
           "avg": 2949.67
         },
         "JP": {
-          "avg": 3650.56
+          "avg": 3651.22
         },
         "MY": {
-          "avg": 2748.17
+          "avg": 2731.67
         },
         "NA": {
           "avg": 3154.75
@@ -2281,19 +2281,19 @@
           "avg": 5728.2
         },
         "PE": {
-          "avg": 4086.5
+          "avg": 3972.25
         },
         "PH": {
-          "avg": 3220.6
+          "avg": 3219.0
         },
         "TH": {
           "avg": 2729.92
         },
         "VN": {
-          "avg": 2915.88
+          "avg": 2920.62
         },
         "ZA": {
-          "avg": 3180.33
+          "avg": 3132.44
         }
       }
     }
