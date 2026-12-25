@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T22:29:56.037930",
+  "last_updated": "2026-12-25T04:44:12.998872",
   "current_best": [
     {
       "id": "tp-cheap-VIE-BKK-2027-04-13T15:45:00+02:00",
@@ -398,6 +398,28 @@
       }
     },
     {
+      "id": "tp-cheap-PRG-SGN-2027-03-07T10:30:00+01:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "PRG",
+      "destination": "SGN",
+      "departure_date": "2027-03-07",
+      "return_date": "2027-03-23",
+      "airline": "PC",
+      "price": 3066.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20SGN%20from%20PRG%20on%202027-03-07%20through%202027-03-23&curr=PLN",
+      "score": 65.0,
+      "score_breakdown": {
+        "price_raw": 3066.0,
+        "days_off": 12,
+        "holiday_count": 0,
+        "in_season": true,
+        "duration_days": 16,
+        "efficiency": 4
+      }
+    },
+    {
       "id": "tp-cheap-BER-HAN-2027-03-04T06:00:00+01:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
@@ -428,12 +450,12 @@
       "departure_date": "2027-05-20",
       "return_date": "2027-06-02",
       "airline": "TR",
-      "price": 2310.0,
+      "price": 2312.0,
       "currency": "PLN",
       "link": "https://www.google.com/travel/flights?q=Flights%20to%20SGN%20from%20VIE%20on%202027-05-20%20through%202027-06-02&curr=PLN",
       "score": 63.2,
       "score_breakdown": {
-        "price_raw": 2310.0,
+        "price_raw": 2312.0,
         "days_off": 9,
         "holiday_count": 1,
         "in_season": false,
@@ -978,12 +1000,12 @@
       "departure_date": "2027-01-08",
       "return_date": "2027-01-10",
       "airline": "W6",
-      "price": 659.0,
+      "price": 683.0,
       "currency": "PLN",
       "link": "https://www.google.com/travel/flights?q=Flights%20to%20ATH%20from%20KRK%20on%202027-01-08%20through%202027-01-10&curr=PLN",
       "score": 56.5,
       "score_breakdown": {
-        "price_raw": 659.0,
+        "price_raw": 683.0,
         "days_off": 1,
         "holiday_count": 0,
         "in_season": false,
@@ -1078,72 +1100,9 @@
         "duration_days": 3,
         "efficiency": 1
       }
-    },
-    {
-      "id": "tp-cheap-KRK-DBV-2027-01-09T07:10:00+01:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "KRK",
-      "destination": "DBV",
-      "departure_date": "2027-01-09",
-      "return_date": "2027-01-11",
-      "airline": "FR",
-      "price": 182.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20DBV%20from%20KRK%20on%202027-01-09%20through%202027-01-11&curr=PLN",
-      "score": 56.5,
-      "score_breakdown": {
-        "price_raw": 182.0,
-        "days_off": 1,
-        "holiday_count": 0,
-        "in_season": false,
-        "duration_days": 2,
-        "efficiency": 1
-      }
     }
   ],
   "history": [
-    {
-      "date": "2026-11-25",
-      "stats": {
-        "AU": {
-          "avg": 4678.75
-        },
-        "BW": {
-          "avg": 4321.0
-        },
-        "CA": {
-          "avg": 5614.5
-        },
-        "JP": {
-          "avg": 3496.29
-        },
-        "MY": {
-          "avg": 3074.78
-        },
-        "NA": {
-          "avg": 3601.0
-        },
-        "NZ": {
-          "avg": 6265.5
-        },
-        "PE": {
-          "avg": 4150.8
-        },
-        "PH": {
-          "avg": 3528.3
-        },
-        "TH": {
-          "avg": 3037.12
-        },
-        "VN": {
-          "avg": 2856.5
-        },
-        "ZA": {
-          "avg": 2944.64
-        }
-      }
-    },
     {
       "date": "2026-11-26",
       "stats": {
@@ -2291,6 +2250,47 @@
         },
         "VN": {
           "avg": 3028.73
+        },
+        "ZA": {
+          "avg": 3419.67
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "stats": {
+        "AU": {
+          "avg": 4263.7
+        },
+        "BW": {
+          "avg": 3659.0
+        },
+        "CA": {
+          "avg": 3087.86
+        },
+        "JP": {
+          "avg": 3604.38
+        },
+        "MY": {
+          "avg": 2794.33
+        },
+        "NA": {
+          "avg": 3530.4
+        },
+        "NZ": {
+          "avg": 5668.2
+        },
+        "PE": {
+          "avg": 4351.6
+        },
+        "PH": {
+          "avg": 3256.0
+        },
+        "TH": {
+          "avg": 2951.25
+        },
+        "VN": {
+          "avg": 3031.19
         },
         "ZA": {
           "avg": 3419.67
