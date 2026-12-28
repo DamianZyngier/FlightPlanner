@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T21:53:50.382464",
+  "last_updated": "2026-12-28T04:53:22.136349",
   "current_best": [
     {
       "id": "tp-cheap-WAW-JNB-2027-01-21T19:05:00+01:00",
@@ -244,28 +244,6 @@
       }
     },
     {
-      "id": "tp-cheap-BER-HKT-2027-02-02T18:55:00+01:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "BER",
-      "destination": "HKT",
-      "departure_date": "2027-02-02",
-      "return_date": "2027-02-24",
-      "airline": "W4",
-      "price": 3044.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20HKT%20from%20BER%20on%202027-02-02%20through%202027-02-24&curr=PLN",
-      "score": 69.6,
-      "score_breakdown": {
-        "price_raw": 3044.0,
-        "days_off": 17,
-        "holiday_count": 0,
-        "in_season": true,
-        "duration_days": 22,
-        "efficiency": 5
-      }
-    },
-    {
       "id": "tp-cheap-RZE-HAN-2027-02-20T05:40:00+01:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
@@ -296,12 +274,12 @@
       "departure_date": "2027-01-28",
       "return_date": "2027-02-18",
       "airline": "G9",
-      "price": 3094.0,
+      "price": 3095.0,
       "currency": "PLN",
       "link": "https://www.google.com/travel/flights?q=Flights%20to%20HKT%20from%20KTW%20on%202027-01-28%20through%202027-02-18&curr=PLN",
       "score": 69.2,
       "score_breakdown": {
-        "price_raw": 3094.0,
+        "price_raw": 3095.0,
         "days_off": 16,
         "holiday_count": 0,
         "in_season": true,
@@ -362,12 +340,12 @@
       "departure_date": "2027-05-03",
       "return_date": "2027-05-23",
       "airline": "W4",
-      "price": 2905.0,
+      "price": 2906.0,
       "currency": "PLN",
       "link": "https://www.google.com/travel/flights?q=Flights%20to%20YVR%20from%20WAW%20on%202027-05-03%20through%202027-05-23&curr=PLN",
       "score": 67.3,
       "score_breakdown": {
-        "price_raw": 2905.0,
+        "price_raw": 2906.0,
         "days_off": 14,
         "holiday_count": 1,
         "in_season": false,
@@ -640,6 +618,28 @@
       }
     },
     {
+      "id": "tp-cheap-BER-HKT-2027-04-23T16:20:00+02:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "BER",
+      "destination": "HKT",
+      "departure_date": "2027-04-23",
+      "return_date": "2027-05-08",
+      "airline": "RJ",
+      "price": 2930.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20HKT%20from%20BER%20on%202027-04-23%20through%202027-05-08&curr=PLN",
+      "score": 62.6,
+      "score_breakdown": {
+        "price_raw": 2930.0,
+        "days_off": 10,
+        "holiday_count": 2,
+        "in_season": false,
+        "duration_days": 15,
+        "efficiency": 5
+      }
+    },
+    {
       "id": "tp-cheap-PRG-DAD-2027-02-06T20:35:00+01:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
@@ -802,12 +802,12 @@
       "departure_date": "2027-01-18",
       "return_date": "2027-02-02",
       "airline": "EY",
-      "price": 3012.0,
+      "price": 3013.0,
       "currency": "PLN",
       "link": "https://www.google.com/travel/flights?q=Flights%20to%20DAD%20from%20WAW%20on%202027-01-18%20through%202027-02-02&curr=PLN",
       "score": 60.9,
       "score_breakdown": {
-        "price_raw": 3012.0,
+        "price_raw": 3013.0,
         "days_off": 12,
         "holiday_count": 0,
         "in_season": true,
@@ -956,12 +956,12 @@
       "departure_date": "2027-01-25",
       "return_date": "2027-02-25",
       "airline": "SQ",
-      "price": 5150.0,
+      "price": 5151.0,
       "currency": "PLN",
       "link": "https://www.google.com/travel/flights?q=Flights%20to%20BNE%20from%20WAW%20on%202027-01-25%20through%202027-02-25&curr=PLN",
       "score": 59.6,
       "score_breakdown": {
-        "price_raw": 5150.0,
+        "price_raw": 5151.0,
         "days_off": 24,
         "holiday_count": 0,
         "in_season": true,
@@ -1103,47 +1103,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-28",
-      "stats": {
-        "AU": {
-          "avg": 4847.0
-        },
-        "BW": {
-          "avg": 5029.0
-        },
-        "CA": {
-          "avg": 3933.0
-        },
-        "JP": {
-          "avg": 3655.0
-        },
-        "MY": {
-          "avg": 2775.5
-        },
-        "NA": {
-          "avg": 3601.0
-        },
-        "NZ": {
-          "avg": 5849.83
-        },
-        "PE": {
-          "avg": 4103.0
-        },
-        "PH": {
-          "avg": 3132.88
-        },
-        "TH": {
-          "avg": 2934.38
-        },
-        "VN": {
-          "avg": 2751.64
-        },
-        "ZA": {
-          "avg": 3417.31
-        }
-      }
-    },
     {
       "date": "2026-11-29",
       "stats": {
@@ -2291,6 +2250,44 @@
         },
         "ZA": {
           "avg": 3281.25
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "stats": {
+        "AU": {
+          "avg": 4481.4
+        },
+        "CA": {
+          "avg": 3228.29
+        },
+        "JP": {
+          "avg": 3663.0
+        },
+        "MY": {
+          "avg": 2766.25
+        },
+        "NA": {
+          "avg": 3973.6
+        },
+        "NZ": {
+          "avg": 5841.0
+        },
+        "PE": {
+          "avg": 4582.5
+        },
+        "PH": {
+          "avg": 3292.1
+        },
+        "TH": {
+          "avg": 2948.92
+        },
+        "VN": {
+          "avg": 3023.29
+        },
+        "ZA": {
+          "avg": 3238.71
         }
       }
     }
