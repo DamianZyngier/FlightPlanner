@@ -1,6 +1,28 @@
 {
-  "last_updated": "2026-12-30T23:54:09.197967",
+  "last_updated": "2026-12-31T05:05:42.225344",
   "current_best": [
+    {
+      "id": "tp-cheap-BER-KUL-2027-01-29T09:00:00+01:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "BER",
+      "destination": "KUL",
+      "departure_date": "2027-01-29",
+      "return_date": "2027-02-26",
+      "airline": "PC",
+      "price": 2850.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20KUL%20from%20BER%20on%202027-01-29%20through%202027-02-26&curr=PLN",
+      "score": 78.8,
+      "score_breakdown": {
+        "price_raw": 2850.0,
+        "days_off": 21,
+        "holiday_count": 0,
+        "in_season": true,
+        "duration_days": 28,
+        "efficiency": 7
+      }
+    },
     {
       "id": "tp-cheap-VIE-MNL-2027-05-20T13:15:00+02:00",
       "source": "Travelpayouts-Cheap",
@@ -450,12 +472,12 @@
       "departure_date": "2027-04-23",
       "return_date": "2027-05-08",
       "airline": "DE",
-      "price": 2593.0,
+      "price": 2592.0,
       "currency": "PLN",
       "link": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20BER%20on%202027-04-23%20through%202027-05-08&curr=PLN",
       "score": 65.4,
       "score_breakdown": {
-        "price_raw": 2593.0,
+        "price_raw": 2592.0,
         "days_off": 10,
         "holiday_count": 2,
         "in_season": false,
@@ -1078,72 +1100,9 @@
         "duration_days": 2,
         "efficiency": 1
       }
-    },
-    {
-      "id": "tp-cheap-KRK-BHX-2027-01-23T06:10:00+01:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "KRK",
-      "destination": "BHX",
-      "departure_date": "2027-01-23",
-      "return_date": "2027-01-25",
-      "airline": "FR",
-      "price": 157.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20BHX%20from%20KRK%20on%202027-01-23%20through%202027-01-25&curr=PLN",
-      "score": 56.5,
-      "score_breakdown": {
-        "price_raw": 157.0,
-        "days_off": 1,
-        "holiday_count": 0,
-        "in_season": false,
-        "duration_days": 2,
-        "efficiency": 1
-      }
     }
   ],
   "history": [
-    {
-      "date": "2026-12-01",
-      "stats": {
-        "AU": {
-          "avg": 4624.7
-        },
-        "BW": {
-          "avg": 5029.0
-        },
-        "CA": {
-          "avg": 3430.17
-        },
-        "JP": {
-          "avg": 3666.4
-        },
-        "MY": {
-          "avg": 2708.0
-        },
-        "NA": {
-          "avg": 3810.75
-        },
-        "NZ": {
-          "avg": 5689.5
-        },
-        "PE": {
-          "avg": 4418.33
-        },
-        "PH": {
-          "avg": 3103.12
-        },
-        "TH": {
-          "avg": 3233.89
-        },
-        "VN": {
-          "avg": 2752.92
-        },
-        "ZA": {
-          "avg": 3447.69
-        }
-      }
-    },
     {
       "date": "2026-12-02",
       "stats": {
@@ -2276,6 +2235,44 @@
         },
         "TH": {
           "avg": 2639.54
+        },
+        "VN": {
+          "avg": 2953.27
+        },
+        "ZA": {
+          "avg": 3312.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "stats": {
+        "AU": {
+          "avg": 4365.92
+        },
+        "CA": {
+          "avg": 3156.86
+        },
+        "JP": {
+          "avg": 3614.0
+        },
+        "MY": {
+          "avg": 2679.0
+        },
+        "NA": {
+          "avg": 3718.5
+        },
+        "NZ": {
+          "avg": 5604.25
+        },
+        "PE": {
+          "avg": 4386.0
+        },
+        "PH": {
+          "avg": 3049.29
+        },
+        "TH": {
+          "avg": 2639.46
         },
         "VN": {
           "avg": 2953.27
