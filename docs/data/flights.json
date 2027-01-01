@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T23:10:19.544750",
+  "last_updated": "2027-01-01T05:29:32.191195",
   "current_best": [
     {
       "id": "tp-cheap-BER-KUL-2027-01-29T09:00:00+01:00",
@@ -90,6 +90,28 @@
       }
     },
     {
+      "id": "tp-cheap-VIE-BKK-2027-04-13T15:45:00+02:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "VIE",
+      "destination": "BKK",
+      "departure_date": "2027-04-13",
+      "return_date": "2027-05-13",
+      "airline": "SV",
+      "price": 2162.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20VIE%20on%202027-04-13%20through%202027-05-13&curr=PLN",
+      "score": 76.5,
+      "score_breakdown": {
+        "price_raw": 2162.0,
+        "days_off": 22,
+        "holiday_count": 2,
+        "in_season": false,
+        "duration_days": 30,
+        "efficiency": 8
+      }
+    },
+    {
       "id": "tp-cheap-VIE-HKT-2027-11-27T15:45:00+01:00",
       "source": "Travelpayouts-Cheap",
       "is_mock": false,
@@ -109,6 +131,28 @@
         "in_season": true,
         "duration_days": 20,
         "efficiency": 5
+      }
+    },
+    {
+      "id": "tp-cheap-VIE-SGN-2027-02-03T08:00:00+01:00",
+      "source": "Travelpayouts-Cheap",
+      "is_mock": false,
+      "origin": "VIE",
+      "destination": "SGN",
+      "departure_date": "2027-02-03",
+      "return_date": "2027-02-27",
+      "airline": "LW",
+      "price": 2902.0,
+      "currency": "PLN",
+      "link": "https://www.google.com/travel/flights?q=Flights%20to%20SGN%20from%20VIE%20on%202027-02-03%20through%202027-02-27&curr=PLN",
+      "score": 75.3,
+      "score_breakdown": {
+        "price_raw": 2902.0,
+        "days_off": 18,
+        "holiday_count": 0,
+        "in_season": true,
+        "duration_days": 24,
+        "efficiency": 6
       }
     },
     {
@@ -307,28 +351,6 @@
         "in_season": true,
         "duration_days": 14,
         "efficiency": 4
-      }
-    },
-    {
-      "id": "tp-cheap-VIE-BKK-2027-11-16T15:45:00+01:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "VIE",
-      "destination": "BKK",
-      "departure_date": "2027-11-16",
-      "return_date": "2027-11-30",
-      "airline": "SV",
-      "price": 2166.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20BKK%20from%20VIE%20on%202027-11-16%20through%202027-11-30&curr=PLN",
-      "score": 68.0,
-      "score_breakdown": {
-        "price_raw": 2166.0,
-        "days_off": 11,
-        "holiday_count": 0,
-        "in_season": true,
-        "duration_days": 14,
-        "efficiency": 3
       }
     },
     {
@@ -548,28 +570,6 @@
         "holiday_count": 0,
         "in_season": false,
         "duration_days": 18,
-        "efficiency": 4
-      }
-    },
-    {
-      "id": "tp-cheap-VIE-SGN-2027-05-20T10:25:00+02:00",
-      "source": "Travelpayouts-Cheap",
-      "is_mock": false,
-      "origin": "VIE",
-      "destination": "SGN",
-      "departure_date": "2027-05-20",
-      "return_date": "2027-06-02",
-      "airline": "TR",
-      "price": 2312.0,
-      "currency": "PLN",
-      "link": "https://www.google.com/travel/flights?q=Flights%20to%20SGN%20from%20VIE%20on%202027-05-20%20through%202027-06-02&curr=PLN",
-      "score": 63.2,
-      "score_breakdown": {
-        "price_raw": 2312.0,
-        "days_off": 9,
-        "holiday_count": 1,
-        "in_season": false,
-        "duration_days": 13,
         "efficiency": 4
       }
     },
@@ -1103,44 +1103,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-12-02",
-      "stats": {
-        "AU": {
-          "avg": 4802.78
-        },
-        "CA": {
-          "avg": 3605.0
-        },
-        "JP": {
-          "avg": 3636.4
-        },
-        "MY": {
-          "avg": 2709.17
-        },
-        "NA": {
-          "avg": 3848.75
-        },
-        "NZ": {
-          "avg": 6023.0
-        },
-        "PE": {
-          "avg": 4317.33
-        },
-        "PH": {
-          "avg": 3122.0
-        },
-        "TH": {
-          "avg": 3248.18
-        },
-        "VN": {
-          "avg": 2799.07
-        },
-        "ZA": {
-          "avg": 3531.08
-        }
-      }
-    },
     {
       "date": "2026-12-03",
       "stats": {
@@ -2276,6 +2238,44 @@
         },
         "VN": {
           "avg": 3020.5
+        },
+        "ZA": {
+          "avg": 3256.71
+        }
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "stats": {
+        "AU": {
+          "avg": 4439.75
+        },
+        "CA": {
+          "avg": 2692.67
+        },
+        "JP": {
+          "avg": 3617.22
+        },
+        "MY": {
+          "avg": 2649.33
+        },
+        "NA": {
+          "avg": 3880.67
+        },
+        "NZ": {
+          "avg": 5507.33
+        },
+        "PE": {
+          "avg": 4485.0
+        },
+        "PH": {
+          "avg": 3180.29
+        },
+        "TH": {
+          "avg": 2740.07
+        },
+        "VN": {
+          "avg": 3062.64
         },
         "ZA": {
           "avg": 3256.71
